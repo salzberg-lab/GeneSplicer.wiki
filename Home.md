@@ -66,7 +66,7 @@ config_file's distributed with GeneSplicer to see concrete examples.
 
 ## Contact Information
 
-You can contact us about GeneSplicer at: [](mailto:mpertea@jhu.edu?subject=GeneSplicer)
+You can contact us about GeneSplicer at: [mpertea@jhu.edu](mailto:mpertea@jhu.edu?subject=GeneSplicer)
 
 ## References
 
