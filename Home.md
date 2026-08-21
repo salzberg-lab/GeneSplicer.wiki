@@ -21,12 +21,10 @@ This software is OSI Certified Open Source Software
 <a href="https://opensource.org/"><img src="https://upload.wikimedia.org/wikipedia/commons/c/c0/Osi_standard_logo.png" alt="OSI Approved" width="60"></a>
 
 
-To download the complete [GeneSplicer system](ftp://ftp.ccb.jhu.edu/pub/software/genesplicer), just
-[click here](ftp://ftp.ccb.jhu.edu/pub/software/genesplicer/GeneSplicer.tar.gz) .
+To download the complete GeneSplicer system, just run
 
-After downloading, uncompress the distribution file by typing:  
 ```  
-tar -xzf GeneSplicer.tar.gz
+git clone https://github.com/salzberg-lab/GeneSplicer.git
 ```          
 
 A directory named 'GeneSplicer/' will be created which contains the executable, training data sets,
