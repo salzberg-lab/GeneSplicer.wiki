@@ -29,7 +29,7 @@ cd genesplicer/sources
 make
 ```          
 
-A directory named 'genesplicer/' will be created which contains the code, executable, training data sets, and other supporting files.
+A directory named `genesplicer/` will be created which contains the code, `genesplicer` executable, training data sets, and other supporting files.
 
 
 ## Training GeneSplicer
