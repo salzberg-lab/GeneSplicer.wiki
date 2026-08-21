@@ -36,7 +36,7 @@ cd genesplicer/sources
 make
 ```
 
-This will create the genesplicer executable.
+This will create the `genesplicer` executable.
 
 
 ## Training GeneSplicer
