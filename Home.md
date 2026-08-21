@@ -36,7 +36,7 @@ A directory named 'genesplicer/' will be created which contains the code, execut
 
 There is no independent program to train GeneSplicer, but there is a way to obtain the necessary
 files by using the training procedure of GlimmerHMM, which can be downloaded from
-[here](ftp://ftp.ccb.jhu.edu/pub/software/glimmerhmm/).
+[here](https://github.com/salzberg-lab/glimmerhmm/wiki).
 
 After running trainGlimmerHMM, create a directory with the following files from the resulted
 GlimmerHMM training directory:
