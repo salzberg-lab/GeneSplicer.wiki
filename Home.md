@@ -21,22 +21,15 @@ This software is OSI Certified Open Source Software
 <a href="https://opensource.org/"><img src="https://upload.wikimedia.org/wikipedia/commons/c/c0/Osi_standard_logo.png" alt="OSI Approved" width="60"></a>
 
 
-To download the complete GeneSplicer system, just run:
+To download and compile GeneSplicer system, just run:
 
 ```  
 git clone https://github.com/salzberg-lab/genesplicer.git
-```          
-
-A directory named 'genesplicer/' will be created which contains the code, training data sets, and other supporting files.
-
-To compile, run:
-
-```
 cd genesplicer/sources
 make
-```
+```          
 
-This will create the `genesplicer` executable.
+A directory named 'genesplicer/' will be created which contains the code, executable, training data sets, and other supporting files.
 
 
 ## Training GeneSplicer
