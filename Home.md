@@ -27,6 +27,7 @@ To download and compile GeneSplicer system, just run:
 git clone https://github.com/salzberg-lab/genesplicer.git
 cd genesplicer/sources
 make
+ls genesplicer
 ```          
 
 A directory named `genesplicer/` will be created which contains the code, `genesplicer` executable, training data sets, and other supporting files.
